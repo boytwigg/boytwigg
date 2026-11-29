@@ -30,14 +30,15 @@ I care about products people can use on a normal Tuesday. The work has to fit th
 | Project | What it shows |
 | --- | --- |
 | **[VC Agent Architecture](https://github.com/boytwigg/vc-agent-architecture)** | A reference build for a 5-agent venture capital team. It covers roles, boundaries, handoffs, privacy considerations, and a phased rollout. |
-| **[BoyTwigg AI](https://github.com/boytwigg/BoyTwigg-Consulting)** | Public examples of operations design, AI-agent work, workflow automation, data migration, and client delivery. |
-| **[Legal Operations Buildout](https://github.com/boytwigg/BoyTwigg-Consulting/tree/main/portfolio)** | A small-business engagement that migrated 900 records, documented 21 workflows, and created 30 reusable task templates. |
+| **[Recruiters Hub](https://github.com/boytwigg/Agentic-recruiter-platform)** | An AI operating layer for an executive search firm, built on Claude. Twelve workflows across the search lifecycle, with the decisions and tradeoffs behind each one. |
+| **[BoyTwigg AI](https://github.com/boytwigg/BoyTwigg-AI)** | Public examples of operations design, AI-agent work, workflow automation, data migration, and client delivery. |
+| **[Legal Operations Buildout](https://github.com/boytwigg/BoyTwigg-AI/tree/main/portfolio)** | A small-business engagement that migrated 900 records, documented 21 workflows, and created 30 reusable task templates. |
 
 ## Repositories to Pin
 
 1. **vc-agent-architecture**. Best example of how I think about agent roles, controls, and rollout.
 2. **BoyTwigg AI**. Broadest view of the work, including client-facing artifacts and portfolio examples.
-3. **A focused implementation repo**. Pin the strongest current build that shows requirements, workflow logic, and a useful output. Keep it small enough that someone can inspect it in one sitting.
+3. **Agentic-recruiter-platform**. My strongest current build. It shows requirements, workflow logic, a decision log, and sample outputs, and it reads in one sitting.
 
 ## How I Work
 
