@@ -14,11 +14,11 @@ I am a deeply flawed human being, but my hope is to bring a level of transparenc
 
 ### My Values 🫶🏾
 
-- **Honesty, transparency, and communication** — We're human. Mistakes happen. Just chat with me and we can figure it out.
-- **Follow through** — Do what you say you're going to do. I put a lot of faith in people's ability to be self-aware, and if you say you can/will do something, I won't micromanage and I'll expect you to see it through. Need help along the way? Communicate. Mistakes 👌🏾 Surprises? 👎🏾
-- **Open-mindedness** — You never know what someone is going through or what makes them who they are today until you seek to understand them without judgement.
-- **Curiosity** — I was born a founder. Entrepreneurs are learners, fact-finders, always looking to challenge their own thinking. If there's something I don't know, I'll take the time to learn it because I want to grow. The place between ambiguity and possibility lights my 🔥.
-- **Work/life integration** — My work is not my life. I've made that mistake before and never again. I put in boundaries to make sure of that. That doesn't mean I'm not one of the most productive people you've ever met. I'm an efficient operator 😉.
+- **Honesty, transparency, and communication:** We're human. Mistakes happen. Just chat with me and we can figure it out.
+- **Follow through:** Do what you say you're going to do. I put a lot of faith in people's ability to be self-aware, and if you say you can/will do something, I won't micromanage and I'll expect you to see it through. Need help along the way? Communicate. Mistakes 👌🏾 Surprises? 👎🏾
+- **Open-mindedness:** You never know what someone is going through or what makes them who they are today until you seek to understand them without judgement.
+- **Curiosity:** I was born a founder. Entrepreneurs are learners, fact-finders, always looking to challenge their own thinking. If there's something I don't know, I'll take the time to learn it because I want to grow. The place between ambiguity and possibility lights my 🔥.
+- **Work/life integration:** My work is not my life. I've made that mistake before and never again. I put in boundaries to make sure of that. That doesn't mean I'm not one of the most productive people you've ever met. I'm an efficient operator 😉.
 
 ### My Strengths 💪🏾
 
@@ -38,7 +38,7 @@ With honesty, transparency, and communication being the top values I listed, thi
   - Feigning interest in something I think is a bad idea. Not my jam. I'm more likely to push back and ask a whole lot of "why"s.
   - Doing things for the sake of visibility. I crush my job because I do, not to gain recognition. Candidly, this is really something I should work on because whether I like it or not, if you are good at broadcasting how great you are, it gets you more promotions and opportunities. Just does 🤷🏾‍♂️.
   - He said, she said. I don't care who said. Can we work please? The only drama I like is on Bravo 📺.
-- Now, does the above mean I can't shut up and take directions? Of course I can — I was in the Army 🫡. But if you want that person, you're only getting about 60% of my superpowers…
+- Now, does the above mean I can't shut up and take directions? Of course I can. I was in the Army 🫡. But if you want that person, you're only getting about 60% of my superpowers…
 - I can write, but do I like it? No. Not at all.
 - I struggle with confidence sometimes. I may second or third guess my own ideas.
 - I tend to be a couple minutes late to meetings. I get locked in on something, enter 'the zone' and become blind to time. It's ok to be like, "hey, you joining soon?"
@@ -71,7 +71,7 @@ With honesty, transparency, and communication being the top values I listed, thi
 ### You to Me ⬅️
 
 - You can be direct. Definitely let me know if something rubs you the wrong way. It's safe to say it was unintentional, so let's address it instead of harbor feelings and build resentment.
-- I want to learn from what you're trying to convey to me, so if I ask questions, I'm not meaning to seem defensive — I'm trying to understand so I can internalize the feedback accurately.
+- I want to learn from what you're trying to convey to me, so if I ask questions, I'm not meaning to seem defensive. I'm trying to understand so I can internalize the feedback accurately.
 - If you can give me specific examples when providing feedback, that helps me connect the dots better as to the point you're making.
 - Give me feedback "in person"/Zoom, not in a message. Tone and body language are important factors in understanding the feedback you have for me. I get anxious, I overthink. I don't want to see a Slack message or email and have to infer from there.
 
@@ -89,16 +89,16 @@ I'm an easy-going guy. No ego. When working with others, I appreciate the same. 
 
 I love to collaborate! It helps if you do the following 👇🏾
 
-- **Clarity** — Is your request clear? Do I know what your expectations are for an outcome? Did you provide me a timeline?
-- **Involvement** — Are you passing this task to me? Are we teaming up on this task? How are we splitting responsibilities?
-- **Communication** — Do you require updates on my progress? Do you have a preference for communication?
+- **Clarity:** Is your request clear? Do I know what your expectations are for an outcome? Did you provide me a timeline?
+- **Involvement:** Are you passing this task to me? Are we teaming up on this task? How are we splitting responsibilities?
+- **Communication:** Do you require updates on my progress? Do you have a preference for communication?
 
 ### For My Manager 🫡
 
-- **Vision/Outcomes** — Let me know what it is that you have in mind. What do you want to use this for? What do you need from the finished product?
-- **Creativity/Autonomy** — Is this a "follow the directions" task or can I find my own approach? How much visibility do you want/need during the process?
-- **Importance** — Where does this task rank on your list of priorities?
-- **Open** — When necessary, are you open to being a thought partner? I love guidance and mentorship if you can help sharpen my sword.
+- **Vision/Outcomes:** Let me know what it is that you have in mind. What do you want to use this for? What do you need from the finished product?
+- **Creativity/Autonomy:** Is this a "follow the directions" task or can I find my own approach? How much visibility do you want/need during the process?
+- **Importance:** Where does this task rank on your list of priorities?
+- **Open:** When necessary, are you open to being a thought partner? I love guidance and mentorship if you can help sharpen my sword.
 
 ---
 
@@ -111,4 +111,4 @@ I love to collaborate! It helps if you do the following 👇🏾
 - I'm first-generation Haitian 🇭🇹
 - I am a MASSIVE college football fan 🏈 Go Hurricanes 🙌🏾
 - When I was in the Army, I was an Intelligence Analyst and had a top-secret clearance 👀
-- I am the biggest foodie and cocktail snob you've ever met. Any city, anywhere — I have a list of restaurants and craft cocktail bars to go to 🥃🍜
+- I am the biggest foodie and cocktail snob you've ever met. Any city, anywhere. I have a list of restaurants and craft cocktail bars to go to 🥃🍜
