@@ -27,18 +27,34 @@ I care about products people can use on a normal Tuesday. The work has to fit th
 
 ## Selected Work
 
-| Project | What it shows |
-| --- | --- |
-| **[VC Agent Architecture](https://github.com/boytwigg/vc-agent-architecture)** | A reference build for a 5-agent venture capital team. It covers roles, boundaries, handoffs, privacy considerations, and a phased rollout. |
-| **[Agentic Recruiting Platform](https://github.com/boytwigg/Agentic-recruiter-platform)** | An AI operating layer for an executive search firm, built on across Claude Code and other agentic platforms. Twelve workflows across the search lifecycle, with the decisions and tradeoffs behind each one. |
-| **[BoyTwigg AI](https://github.com/boytwigg/BoyTwigg-AI)** | Public examples of operations design, AI-agent work, workflow automation, data migration, and client delivery. |
-| **[AI Legal Operations](https://github.com/boytwigg/ai-legal-operations)** | A solo law practice moved from scattered tools to one system of record. Covers the migration, the automated client lifecycle, a court-form PDF pipeline, live-system audits, and the plan to replace Zapier with an AI operations agent. |
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/boytwigg/vc-agent-architecture"><img src="assets/gallery/vc-agent-architecture.png" alt="VC Agent Architecture: five AI agents covering a venture firm's operations"></a>
+<br><b><a href="https://github.com/boytwigg/vc-agent-architecture">VC Agent Architecture</a></b>
+<br><sub>Five coordinated AI agents for a venture firm, with partners making every call.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img src="assets/gallery/agentic-recruiter-platform.png" alt="Agentic Recruiting Platform: one conversation that runs an executive search desk"></a>
+<br><b><a href="https://github.com/boytwigg/Agentic-recruiter-platform">Agentic Recruiting Platform</a></b>
+<br><sub>Twelve recruiting workflows on Claude, connected to the firm's systems.</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/boytwigg/ai-legal-operations"><img src="assets/gallery/ai-legal-operations.png" alt="AI Legal Operations: a solo law practice rebuilt as one connected system"></a>
+<br><b><a href="https://github.com/boytwigg/ai-legal-operations">AI Legal Operations</a></b>
+<br><sub>A solo law practice rebuilt as one system, from first booking to closing.</sub>
+</td>
+</tr>
+</table>
+
+<p align="center">See more public work, client-facing artifacts and how I deliver in <a href="https://github.com/boytwigg/BoyTwigg-AI"><b>BoyTwigg AI</b></a>.</p>
 
 ## Repositories to Pin
 
 1. **vc-agent-architecture**. Best example of how I think about agent roles, controls, and rollout.
 2. **BoyTwigg AI**. Broadest view of the work, including client-facing artifacts and portfolio examples.
 3. **Agentic-recruiter-platform**. My strongest current build. It shows requirements, workflow logic, a decision log, and sample outputs, and it reads in one sitting.
+4. **ai-legal-operations**. The deepest end-to-end engagement, from audit and migration to automation, testing, and an AI agent plan.
 
 ## How I Work
 
