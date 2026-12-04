@@ -10,7 +10,7 @@ My work sits across product, operations, and implementation. I have worked in en
 
 <p align="center">
   <a href="https://boytwigg.youcanbook.me/"><img alt="Book a call" src="https://img.shields.io/badge/BOOK_A_CALL-7CF2A4?style=for-the-badge&logo=googlecalendar&logoColor=111111"></a>
-  <a href="https://www.boytwigg.ai"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-FFCC18?style=for-the-badge&logo=googlechrome&logoColor=111111"></a>
+  <a href="https://www.boytwigg.com"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-FFCC18?style=for-the-badge&logo=googlechrome&logoColor=111111"></a>
   <a href="https://www.linkedin.com/in/boytwigg"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-087EBA?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/boytwigg"><img alt="GitHub" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="./USER-MANUAL.md"><img alt="User Manual" src="https://img.shields.io/badge/USER_MANUAL-5B4B8A?style=for-the-badge&logo=readme&logoColor=white"></a>
